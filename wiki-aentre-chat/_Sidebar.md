@@ -1,4 +1,4 @@
-### 🐾 L'Æntre Chats
+### 🐾 L'Æntre Chat
 
 - [Accueil](Home)
 

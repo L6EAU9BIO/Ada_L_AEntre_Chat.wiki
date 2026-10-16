@@ -1,6 +1,6 @@
-# L'Æntre Chats — Lovelace Factory
+# L'Æntre Chat — Lovelace Factory
 
-> Application web de gestion d'un bar à chats (*Coffee Cat*).
+> Application web de gestion d'un bar à chats.
 > Projet de fin de formation **Ada Tech School** (campus de Nantes) — titre RNCP niveau 6 *Développeur d'applications*.
 
 Bienvenue sur le wiki du projet. On y trouve tout ce qu'il faut pour **comprendre le projet**, **l'installer** et **y contribuer** en respectant les règles de l'équipe.
@@ -9,7 +9,7 @@ Bienvenue sur le wiki du projet. On y trouve tout ce qu'il faut pour **comprendr
 
 ## Le projet en une phrase
 
-Pomme, gérante du bar à chats **L'Æntre Chats**, prend ses réservations par téléphone en plein service et les note sur un carnet : l'application lui permet de **gérer les réservations de tables et de salons sans conflit ni surréservation**.
+Pomme, gérante du bar à chats **L'Æntre Chat**, prend ses réservations par téléphone en plein service et les note sur un carnet : l'application lui permet de **gérer les réservations de tables et de salons sans conflit ni surréservation**.
 
 ## Par où commencer ?
 
@@ -40,4 +40,4 @@ Pomme, gérante du bar à chats **L'Æntre Chats**, prend ses réservations par 
 | Alison | [@alisonbarros787-hash](https://github.com/alisonbarros787-hash) |
 | Marin Nicolle Poussier | [@L6EAU9BIO](https://github.com/L6EAU9BIO) |
 
-**Commanditaire :** Pomme, gérante de L'Æntre Chats.
+**Commanditaire :** Pomme, gérante de L'Æntre Chat.

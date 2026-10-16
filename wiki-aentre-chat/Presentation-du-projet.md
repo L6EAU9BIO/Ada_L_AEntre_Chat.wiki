@@ -2,7 +2,7 @@
 
 ## Quoi ?
 
-**L'Æntre Chats** est une application web de gestion pour un bar à chats (*Coffee Cat*) : un café où les clients consomment au milieu de chats, souvent confiés par une association et proposés à l'adoption.
+**L'Æntre Chat** est une application web de gestion pour un bar à chats : un café où les clients consomment au milieu de chats, souvent confiés par une association et proposés à l'adoption.
 
 Le projet porte le nom de code **Lovelace Factory**.
 
@@ -33,7 +33,7 @@ Un bar à chats mêle deux activités :
                                │
                                ▼
                  ┌──────────────────────────┐
-                 │   L'Æntre Chats : un     │
+                 │   L'Æntre Chat : un      │
                  │   seul outil pour tout   │
                  └──────────────────────────┘
 ```
@@ -55,7 +55,7 @@ L'application vise à :
 | | |
 |---|---|
 | **Âge** | 38 ans |
-| **Rôle** | Gérante et fondatrice du bar à chats L'Æntre Chats |
+| **Rôle** | Gérante et fondatrice du bar à chats L'Æntre Chat |
 | **Parcours** | Ancienne salariée en restauration, passionnée par la protection animale. A ouvert son café il y a 2 ans, en partenariat avec une association qui lui confie des chats à l'adoption. |
 | **Aisance numérique** | Moyenne : smartphone et réseaux sociaux au quotidien, mais aucun outil dédié à la gestion de son commerce |
 

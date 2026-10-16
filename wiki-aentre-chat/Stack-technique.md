@@ -17,26 +17,44 @@
 ## Comment les morceaux communiquent
 
 ```mermaid
-flowchart LR
-    U["👤 Client / Pomme<br/>(navigateur)"]
-    F["⚛️ Front React<br/>localhost:5173"]
-    A["🟢 API Express<br/>localhost:3000"]
-    D[("🐘 PostgreSQL<br/>conteneur Docker<br/>localhost:5439")]
+flowchart TB
+    U["Client ou Pomme<br/>navigateur"]
+    F["Front React<br/>port 5173"]
+    A["API Express<br/>port 3000"]
+    D[("PostgreSQL<br/>Docker, port 5439")]
 
-    U -- "clique, remplit<br/>un formulaire" --> F
-    F -- "requête HTTP<br/>(fetch, JSON)" --> A
-    A -- "requête SQL<br/>(pool pg)" --> D
-    D -- "lignes de résultat" --> A
-    A -- "réponse JSON" --> F
-    F -- "affiche la page" --> U
+    U -->|HTTP| F
+    F -->|JSON| A
+    A -->|SQL| D
 ```
 
-**Exemple concret : réserver une table**
+Chaque couche ne parle qu'à sa voisine : le front ne touche jamais directement la base, il passe toujours par l'API. Les réponses remontent par le même chemin, en sens inverse.
 
-1. Le client choisit un créneau et valide le formulaire dans le **front**.
-2. Le front envoie une requête `POST` avec les infos en JSON à l'**API**.
-3. L'API vérifie que le créneau est libre, puis enregistre la réservation dans **PostgreSQL**.
-4. PostgreSQL confirme, l'API renvoie la réservation créée, le front affiche la confirmation.
+### Exemple concret : réserver une table
+
+```mermaid
+sequenceDiagram
+    actor C as Client
+    participant F as Front React
+    participant A as API Express
+    participant D as PostgreSQL
+
+    C->>F: choisit un créneau et valide
+    F->>A: POST /reservations (JSON)
+    A->>D: le créneau est-il libre ?
+    D-->>A: oui
+    A->>D: enregistre la réservation
+    D-->>A: réservation créée
+    A-->>F: 201 + réservation (JSON)
+    F-->>C: affiche la confirmation
+```
+
+| Étape | Qui | Ce qui se passe |
+|---|---|---|
+| 1 | Front | Le client remplit le formulaire, le front envoie une requête `POST` en JSON |
+| 2 | API | Elle vérifie dans la base que le créneau est libre |
+| 3 | Base | Elle enregistre la réservation et la renvoie à l'API |
+| 4 | API → Front | L'API répond `201` (créé), le front affiche la confirmation |
 
 > La vérification « créneau libre » se fait **côté serveur** : c'est la parade au risque de double réservation (voir [Présentation du projet](Presentation-du-projet#risques-identifiés)).
 
